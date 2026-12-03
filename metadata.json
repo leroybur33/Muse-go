@@ -1,0 +1,6 @@
+{
+  "name": "MuseLink",
+  "description": "Muse companion launcher with native phone hardware connectors, remote MCP bridge, low-RAM optimization, and Android APK auto-updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
